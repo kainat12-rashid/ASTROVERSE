@@ -1,0 +1,142 @@
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+.landing {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: #02030a;
+  color: #ffffff;
+}
+
+.space-canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.space-canvas canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ASTRO logo */
+
+.brand {
+  position: absolute;
+  top: 34px;
+  left: 5%;
+  z-index: 5;
+}
+
+.brand-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.brand-wordmark {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 23px;
+  font-weight: 400;
+  letter-spacing: 8px;
+  color: #ffffff;
+  text-shadow: 0 0 20px rgba(65, 174, 255, 0.5);
+}
+
+/* Main title */
+
+.hero-copy {
+  position: absolute;
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  width: min(92%, 1000px);
+  transform: translate(-50%, -50%);
+  text-align: center;
+  pointer-events: none;
+}
+
+.tagline {
+  color: #b9c8ff;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 6px;
+  margin-bottom: 28px;
+}
+
+.hero-copy h1 {
+  font-size: clamp(45px, 9vw, 115px);
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  color: #ffffff;
+
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.25),
+    0 0 30px rgba(95, 145, 255, 0.45),
+    0 0 75px rgba(95, 95, 255, 0.25);
+}
+
+.hero-description {
+  color: rgba(226, 232, 255, 0.8);
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  line-height: 1.8;
+  margin-top: 28px;
+}
+
+/* Bottom text */
+
+.exploration-hint {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+
+  color: rgba(210, 220, 255, 0.65);
+  font-size: 9px;
+  letter-spacing: 4px;
+  white-space: nowrap;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .brand {
+    top: 24px;
+    left: 24px;
+  }
+
+  .brand-wordmark {
+    font-size: 18px;
+    letter-spacing: 6px;
+  }
+
+  .tagline {
+    font-size: 8px;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+  }
+
+  .hero-copy h1 {
+    font-size: 42px;
+    letter-spacing: 0.09em;
+  }
+
+  .hero-description {
+    font-size: 11px;
+  }
+
+  .exploration-hint {
+    font-size: 7px;
+    letter-spacing: 2px;
+  }
+}
